@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marcus — Thérapeute Bioénergétique · Genève</title>
+  <meta name="description" content="Thérapeute à Genève. Massage somatique et accompagnement transformatif sur-mesure. Séances de 1h minimum." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg:      #0b0a09;
+      --surf:    #0f0e0b;
+      --card:    #161310;
+      --card-h:  #1e1a14;
+      --gold:    #c4996a;
+      --gold-l:  #d9b484;
+      --gold-d:  #735a3a;
+      --gold-bg: rgba(196,153,106,.06);
+      --text:    #ede8e1;
+      --text-d:  #c0b7aa;
+      --sub:     #7e7265;
+      --bdr:     #211d16;
+      --bdr-s:   #1a1710;
+      --fh:      'Cormorant Garamond', Georgia, serif;
+      --fb:      'Inter', system-ui, sans-serif;
+      --max:     1100px;
+    }
+    html { scroll-behavior: smooth; }
+    body { background: var(--bg); color: var(--text); font-family: var(--fb); font-weight: 300; line-height: 1.75; overflow-x: hidden; }
+    img  { display: block; max-width: 100%; }
+    a    { text-decoration: none; color: inherit; }
+    ::-webkit-scrollbar { width: 3px; }
+    ::-webkit-scrollbar-track { background: var(--bg); }
+    ::-webkit-scrollbar-thumb { background: var(--gold-d); border-radius: 2px; }
+    .wrap  { max-width: var(--max); margin: 0 auto; padding: 0 2.5rem; }
+    .lbl   { display: inline-block; font-size: .64rem; letter-spacing: .4em; text-transform: uppercase; color: var(--gold); margin-bottom: 1.2rem; }
+    .h2    { font-family: var(--fh); font-size: clamp(2rem, 4vw, 3.4rem); font-weight: 300; line-height: 1.22; }
+    .body  { font-size: .9rem; color: var(--sub); line-height: 1.95; }
+    em     { font-style: italic; color: var(--gold); }
+    .s     { padding: 7rem 0; }
+    .div   { height: 1px; background: var(--bdr); }
+    .div-g { height: 1px; background: linear-gradient(to right, transparent, var(--gold-d) 40%, transparent); }
+    .r  { opacity: 0; transform: translateY(24px); transition: opacity .85s ease, transform .85s ease; }
+    .r.on { opacity: 1; transform: none; }
+    .d1 { transition-delay: .1s } .d2 { transition-delay: .2s } .d3 { transition-delay: .3s } .d4 { transition-delay: .4s }
+    .btn { display: inline-flex; align-items: center; font-size: .73rem; font-weight: 400; letter-spacing: .22em; text-transform: uppercase; padding: .95rem 2.4rem; border-radius: 2px; cursor: pointer; transition: all .3s; border: none; }
+    .btn-g  { background: var(--gold); color: var(--bg); }
+    .btn-g:hover { background: var(--gold-l); transform: translateY(-2px); box-shadow: 0 8px 32px rgba(196,153,106,.25); }
+    .btn-o  { background: transparent; color: var(--text-d); border: 1px solid var(--bdr); }
+    .btn-o:hover { border-color: var(--gold-d); color: var(--text); }
+    nav { position: fixed; top: 0; left: 0; right: 0; z-index: 200; padding: 1.5rem 2.5rem; display: flex; align-items: center; justify-content: space-between; transition: all .4s; border-bottom: 1px solid transparent; }
+    nav.sc { background: rgba(11,10,9,.96); padding: 1rem 2.5rem; border-color: var(--bdr); backdrop-filter: blur(10px); }
+    .nb { display: flex; align-items: center; gap: .85rem; }
+    .nb svg { width: 32px; height: 32px; }
+    .nb span { font-family: var(--fh); font-size: 1rem; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; }
+    .nm { display: flex; align-items: center; gap: 2.5rem; list-style: none; }
+    .nm a { font-size: .72rem; letter-spacing: .18em; text-transform: uppercase; color: var(--sub); transition: color .3s; }
+    .nm a:hover { color: var(--text); }
+    .nm .nc { color: var(--gold); border: 1px solid var(--gold-d); padding: .5rem 1.4rem; border-radius: 2px; transition: all .3s; }
+    .nm .nc:hover { background: var(--gold); color: var(--bg); }
+    #hero { position: relative; min-height: 100vh; display: flex; align-items: flex-end; padding-bottom: 7rem; overflow: hidden; }
+    #hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 65% 70% at 85% 35%, rgba(160,110,45,.1) 0%, transparent 55%), radial-gradient(ellipse 50% 60% at 10% 80%, rgba(100,70,25,.07) 0%, transparent 50%), linear-gradient(155deg, #0e0c09 0%, #13100a 40%, #0c0b08 70%, #0b0a07 100%); }
+    #hero::after { content: ''; position: absolute; inset: 0; background-image: linear-gradient(rgba(196,153,106,.025) 1px, transparent 1px), linear-gradient(90deg, rgba(196,153,106,.025) 1px, transparent 1px); background-size: 80px 80px; pointer-events: none; }
+    .hc { position: relative; z-index: 2; padding: 0 2.5rem; max-width: 820px; }
+    .hc-top { height: 120px; }
+    .h-eye { font-size: .66rem; letter-spacing: .44em; text-transform: uppercase; color: var(--gold); margin-bottom: 2.2rem; opacity: 0; animation: fu .8s .3s forwards; }
+    .h-title { font-family: var(--fh); font-size: clamp(3rem, 6.5vw, 5.8rem); font-weight: 300; line-height: 1.1; margin-bottom: 2.2rem; opacity: 0; animation: fu .9s .5s forwards; }
+    .h-desc { font-size: .9rem; color: var(--text-d); max-width: 460px; line-height: 2; margin-bottom: 3rem; opacity: 0; animation: fu .9s .72s forwards; }
+    .h-act { display: flex; gap: 1rem; flex-wrap: wrap; opacity: 0; animation: fu .9s .92s forwards; }
+    .h-line { display: block; width: 40px; height: 1px; background: var(--gold-d); margin-bottom: 2rem; opacity: 0; animation: fu .6s .15s forwards; }
+    .stat-sec { background: var(--surf); text-align: center; }
+    .stat-sec .h2 { max-width: 780px; margin: 0 auto 1.8rem; }
+    #pourqui { background: var(--bg); }
+    .pq-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 2px; margin-top: 4rem; border: 1px solid var(--bdr); border-radius: 3px; overflow: hidden; }
+    .pq { background: var(--card); padding: 3rem 2.4rem; position: relative; transition: background .3s; }
+    .pq:hover { background: var(--card-h); }
+    .pq::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 1px; background: linear-gradient(to right, var(--gold), transparent); opacity: 0; transition: opacity .3s; }
+    .pq:hover::before { opacity: 1; }
+    .pq-n { font-family: var(--fh); font-size: 2.8rem; font-weight: 300; color: var(--gold); opacity: .15; line-height: 1; margin-bottom: 1.4rem; }
+    .pq h3 { font-family: var(--fh); font-size: 1.3rem; font-weight: 400; margin-bottom: .8rem; }
+    .pq p { font-size: .86rem; color: var(--sub); line-height: 1.9; }
+    #process { background: var(--surf); }
+    .proc-hd { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: end; margin-bottom: 5rem; }
+    .steps { display: grid; grid-template-columns: repeat(3,1fr); gap: 2.5rem; }
+    .step { padding-top: 2.5rem; position: relative; }
+    .step::before { content: ''; position: absolute; top: 1.2rem; left: 0; right: 0; height: 1px; background: var(--bdr-s); }
+    .st-n { position: absolute; top: 0; left: 0; font-family: var(--fh); font-size: 3rem; font-weight: 300; color: var(--gold); opacity: .15; line-height: 1; }
+    .step h3 { font-family: var(--fh); font-size: 1.25rem; font-weight: 400; margin-bottom: .7rem; }
+    .step p { font-size: .86rem; color: var(--sub); line-height: 1.9; }
+    .st-dur { display: inline-block; margin-top: 1rem; font-size: .62rem; letter-spacing: .2em; text-transform: uppercase; color: var(--gold); border: 1px solid var(--gold-d); padding: .3rem .85rem; border-radius: 50px; }
+    #services { background: var(--bg); }
+    .svc-hd { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: end; margin-bottom: 4rem; }
+    .svc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; border: 1px solid var(--bdr); border-radius: 3px; overflow: hidden; }
+    .svc { background: var(--card); padding: 3rem 2.5rem; display: flex; flex-direction: column; transition: background .3s; }
+    .svc:hover { background: var(--card-h); }
+    .svc-ico { width: 40px; height: 40px; margin-bottom: 1.8rem; opacity: .5; }
+    .svc-cat { font-size: .63rem; letter-spacing: .28em; text-transform: uppercase; color: var(--gold); margin-bottom: .5rem; }
+    .svc h3 { font-family: var(--fh); font-size: 1.55rem; font-weight: 400; margin-bottom: 1rem; }
+    .svc p { font-size: .87rem; color: var(--sub); line-height: 1.9; flex-grow: 1; margin-bottom: 1.8rem; }
+    .svc ul { list-style: none; margin-bottom: 2.2rem; display: flex; flex-direction: column; gap: .45rem; }
+    .svc ul li { font-size: .82rem; color: var(--sub); padding-left: 1.3rem; position: relative; }
+    .svc ul li::before { content: '—'; position: absolute; left: 0; color: var(--gold-d); }
+    .svc-pr { border-top: 1px solid var(--bdr); padding-top: 1.3rem; font-family: var(--fh); font-size: 1.25rem; display: flex; align-items: baseline; gap: .5rem; }
+    .svc-pr small { font-family: var(--fb); font-size: .75rem; color: var(--sub); }
+    #about { background: var(--surf); }
+    .ab-wrap { display: grid; grid-template-columns: 380px 1fr; gap: 7rem; align-items: center; }
+    .pf { position: relative; }
+    .pf::before { content: ''; position: absolute; top: -1.8rem; left: -1.8rem; right: 1.8rem; bottom: 1.8rem; border: 1px solid var(--bdr); border-radius: 3px; z-index: 0; }
+    .pf-ph { position: relative; z-index: 1; width: 100%; height: 560px; border-radius: 3px; background: var(--card); display: flex; align-items: center; justify-content: center; }
+    .pf-ph span { font-family: var(--fh); font-size: 9rem; font-weight: 300; color: var(--gold); opacity: .12; letter-spacing: -.02em; }
+    .ab-q { font-family: var(--fh); font-size: 1.28rem; font-weight: 300; font-style: italic; line-height: 1.65; color: var(--text-d); padding: 1.8rem 2rem; margin: 2.2rem 0; border-left: 2px solid var(--gold); background: var(--gold-bg); border-radius: 0 3px 3px 0; }
+    .ab-b { font-size: .88rem; color: var(--sub); line-height: 2; margin-bottom: 1.2rem; }
+    .stats { display: flex; gap: 3rem; padding: 2.2rem 0; border-top: 1px solid var(--bdr); margin-top: 1.8rem; }
+    .s-n { font-family: var(--fh); font-size: 2.4rem; font-weight: 300; color: var(--gold); line-height: 1; }
+    .s-l { font-size: .68rem; letter-spacing: .18em; text-transform: uppercase; color: var(--sub); margin-top: .3rem; }
+    #manifeste { background: var(--bg); text-align: center; position: relative; overflow: hidden; }
+    #manifeste::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 75% 55% at 50% 50%, rgba(196,153,106,.05) 0%, transparent 65%); pointer-events: none; }
+    .mani { font-family: var(--fh); font-size: clamp(1.5rem, 2.8vw, 2.6rem); font-weight: 300; line-height: 1.55; max-width: 820px; margin: 0 auto 3.5rem; }
+    .tags { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; max-width: 640px; margin: 0 auto; }
+    .tag { font-size: .68rem; letter-spacing: .16em; text-transform: uppercase; color: var(--sub); border: 1px solid var(--bdr); padding: .4rem 1.1rem; border-radius: 50px; transition: all .3s; cursor: default; }
+    .tag:hover { border-color: var(--gold-d); color: var(--gold); }
+    #invest { background: var(--surf); }
+    .inv-hd { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: end; margin-bottom: 4rem; }
+    .inv-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; border: 1px solid var(--bdr); border-radius: 3px; overflow: hidden; }
+    .inv { background: var(--card); padding: 2.8rem 2.4rem; transition: background .3s; }
+    .inv:hover { background: var(--card-h); }
+    .inv.feat { background: var(--card-h); }
+    .inv-cat { font-size: .63rem; letter-spacing: .26em; text-transform: uppercase; color: var(--gold); margin-bottom: .4rem; }
+    .inv-name { font-family: var(--fh); font-size: 1.45rem; font-weight: 400; margin-bottom: 1.6rem; }
+    .inv-rows { display: flex; flex-direction: column; gap: .65rem; margin-bottom: 1.3rem; }
+    .inv-row { display: flex; justify-content: space-between; align-items: baseline; }
+    .inv-lbl { font-size: .82rem; color: var(--sub); }
+    .inv-amt { font-family: var(--fh); font-size: 1.25rem; }
+    .inv-sep { height: 1px; background: var(--bdr); margin: 1.1rem 0; }
+    .inv-combo { font-size: .8rem; color: var(--sub); font-style: italic; }
+    .inv-combo strong { color: var(--gold); font-style: normal; font-family: var(--fh); font-size: 1rem; }
+    .inv-note { margin-top: 2rem; font-size: .8rem; color: var(--sub); font-style: italic; padding-left: 1.3rem; border-left: 2px solid var(--bdr); max-width: 560px; }
+    .inv-disco { margin-top: 3rem; padding: 2.8rem; background: var(--gold-bg); border: 1px solid var(--gold-d); border-radius: 3px; display: flex; align-items: center; justify-content: space-between; gap: 2.5rem; }
+    .inv-disco h3 { font-family: var(--fh); font-size: 1.5rem; font-weight: 300; margin-bottom: .4rem; }
+    .inv-disco p { font-size: .86rem; color: var(--sub); max-width: 420px; line-height: 1.9; }
+    #contact { background: var(--bg); text-align: center; padding: 10rem 2.5rem; position: relative; overflow: hidden; }
+    #contact::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 65% 50% at 50% 50%, rgba(196,153,106,.07) 0%, transparent 60%); pointer-events: none; }
+    .ct-logo { width: 52px; margin: 0 auto 2.2rem; opacity: .35; }
+    .ct-h2 { max-width: 660px; margin: 0 auto 1.8rem; }
+    .ct-sub { max-width: 400px; margin: 0 auto 3.5rem; font-size: .9rem; color: var(--sub); line-height: 2; }
+    .ct-email { margin-top: 2.2rem; font-size: .83rem; color: var(--sub); }
+    .ct-email a { color: var(--gold); border-bottom: 1px solid rgba(196,153,106,.3); transition: border-color .3s; }
+    .ct-email a:hover { border-color: var(--gold); }
+    .ct-loc { margin-top: 4rem; padding-top: 2.5rem; border-top: 1px solid var(--bdr); display: flex; justify-content: center; gap: 4rem; }
+    .loc .lc { font-size: .6rem; letter-spacing: .28em; text-transform: uppercase; color: var(--gold); margin-bottom: .4rem; }
+    .loc .lv { font-family: var(--fh); font-size: 1.05rem; color: var(--text-d); }
+    footer { background: var(--surf); border-top: 1px solid var(--bdr); padding: 2.5rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1.2rem; }
+    .fb { display: flex; align-items: center; gap: .7rem; }
+    .fb svg { width: 24px; opacity: .45; }
+    .fb span { font-family: var(--fh); font-size: .88rem; letter-spacing: .18em; text-transform: uppercase; color: var(--sub); }
+    .fl { display: flex; gap: 2rem; list-style: none; }
+    .fl a { font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; color: var(--sub); transition: color .3s; }
+    .fl a:hover { color: var(--text); }
+    .fc { font-size: .7rem; color: var(--bdr); letter-spacing: .06em; }
+    @keyframes fu { from{opacity:0;transform:translateY(20px)} to{opacity:1;transform:none} }
+    @media(max-width:900px){
+      .wrap{padding:0 1.4rem} nav,nav.sc{padding:1rem 1.4rem} .nm{display:none} .hc{padding:0 1.4rem}
+      .pq-grid,.steps,.svc-grid,.inv-grid{grid-template-columns:1fr}
+      .proc-hd,.svc-hd,.inv-hd{grid-template-columns:1fr;gap:1.8rem}
+      .ab-wrap{grid-template-columns:1fr;gap:3.5rem} .pf-ph{height:320px}
+      .inv-disco{flex-direction:column;gap:1.2rem;text-align:center}
+      .ct-loc{flex-direction:column;gap:1.8rem;align-items:center}
+      footer{flex-direction:column;align-items:flex-start}
+    }
+    @media(max-width:520px){ .h-act,.stats{flex-direction:column} }
+  </style>
+</head>
+<body>
+
+<nav id="nav">
+  <a href="#" class="nb">
+    <svg viewBox="0 0 100 100" fill="none"><line x1="50" y1="50" x2="50" y2="72" stroke="#c4996a" stroke-width="2.5"/><path d="M50 72 C40 79 28 84 16 88" stroke="#c4996a" stroke-width="1.5" fill="none" stroke-linecap="round"/><path d="M50 72 C60 79 72 83 82 87" stroke="#c4996a" stroke-width="1.5" fill="none" stroke-linecap="round"/><path d="M50 72 C46 80 43 86 40 93" stroke="#c4996a" stroke-width="1.5" fill="none" stroke-linecap="round"/><path d="M50 72 C54 80 56 85 58 91" stroke="#c4996a" stroke-width="1.5" fill="none" stroke-linecap="round"/><circle cx="50" cy="32" r="22" stroke="#c4996a" stroke-width="1.3" fill="none"/><circle cx="33" cy="38" r="12" stroke="#c4996a" stroke-width="0.9" fill="none" opacity="0.55"/><circle cx="67" cy="38" r="12" stroke="#c4996a" stroke-width="0.9" fill="none" opacity="0.55"/><circle cx="50" cy="17" r="10" stroke="#c4996a" stroke-width="0.9" fill="none" opacity="0.55"/></svg>
+    <span>Marcus</span>
+  </a>
+  <ul class="nm">
+    <li><a href="#pourqui">Pour qui</a></li>
+    <li><a href="#services">Approche</a></li>
+    <li><a href="#about">À propos</a></li>
+    <li><a href="#invest">Investissement</a></li>
+    <li><a href="#contact" class="nc">Demander une consultation</a></li>
+  </ul>
+</nav>
+
+<section id="hero">
+  <div class="hc">
+    <div class="hc-top"></div>
+    <span class="h-line"></span>
+    <p class="h-eye">Thérapeute Bioénergétique · Genève</p>
+    <h1 class="h-title">
+      La plupart cherchent<br>
+      à <em>aller mieux.</em><br>
+      Mes clients choisissent<br>
+      d'aller <em>plus loin.</em>
+    </h1>
+    <p class="h-desc">
+      Accompagnement sur-mesure pour ceux qui exigent l'essentiel.<br>
+      Massage somatique · Accompagnement transformatif.<br>
+      Séances de 1h minimum. Genève.
+    </p>
+    <div class="h-act">
+      <a href="#contact" class="btn btn-g">Demander une consultation</a>
+      <a href="#pourqui" class="btn btn-o">Découvrir l'approche</a>
+    </div>
+  </div>
+</section>
+
+<div class="div"></div>
+<section class="stat-sec s">
+  <div class="wrap">
+    <span class="lbl r">Le vrai obstacle</span>
+    <h2 class="h2 r d1">
+      Votre vie ne manque pas<br>de solutions.<br>
+      Elle manque de ce que le corps<br><em>seul peut révéler.</em>
+    </h2>
+    <p class="body r d2" style="max-width:520px;margin:1.8rem auto 0;text-align:center">
+      Après 9 ans de pratique, j'ai constaté une constante : les personnes les plus avancées dans leur développement atteignent un point où la compréhension intellectuelle ne suffit plus. Elles comprennent. Et pourtant, quelque chose dans le corps n'a pas encore suivi.
+    </p>
+  </div>
+</section>
+<div class="div"></div>
+
+<section id="pourqui" class="s">
+  <div class="wrap">
+    <span class="lbl r">Pour qui</span>
+    <h2 class="h2 r d1" style="max-width:520px">
+      Pas pour tout le monde.<br><em>Pour vous, peut-être.</em>
+    </h2>
+    <div class="pq-grid">
+      <div class="pq r d1">
+        <div class="pq-n">01</div>
+        <h3>Ceux qui ont déjà fait le travail</h3>
+        <p>Thérapie, coaching, retraites — vous connaissez les outils. Ce que vous cherchez maintenant travaille à un niveau que la parole seule n'atteint pas.</p>
+      </div>
+      <div class="pq r d2">
+        <div class="pq-n">02</div>
+        <h3>Les dirigeants et entrepreneurs</h3>
+        <p>Vous portez une pression que peu comprennent. Vous cherchez un espace où ce poids se dépose — et où quelque chose de plus juste peut émerger.</p>
+      </div>
+      <div class="pq r d3">
+        <div class="pq-n">03</div>
+        <h3>Les personnes en transition</h3>
+        <p>À un carrefour de vie — carrière, relation, sens. Vous avez les ressources. Ce qui manque, c'est la cohérence interne entre ce que vous savez et ce que vous ressentez.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="div"></div>
+
+<section id="process" class="s">
+  <div class="wrap">
+    <div class="proc-hd">
+      <div>
+        <span class="lbl r">Le processus</span>
+        <h2 class="h2 r d1">
+          Chaque séance est<br>un espace à part —<br>
+          où le corps<br><em>reprend la parole.</em>
+        </h2>
+      </div>
+      <p class="body r d2">
+        Il n'y a pas de protocole unique. Chaque personne arrive avec son propre rythme, ses propres résistances, sa propre profondeur. Mon travail est de créer les conditions pour que ce qui veut émerger puisse le faire — à votre mesure.
+      </p>
+    </div>
+    <div class="steps">
+      <div class="step r d1">
+        <span class="st-n">01</span>
+        <h3>Première rencontre</h3>
+        <p>Un échange sans engagement pour comprendre votre intention, ce que vous portez, ce qui vous a amené là.</p>
+        <span class="st-dur">30 min · Sans engagement</span>
+      </div>
+      <div class="step r d2">
+        <span class="st-n">02</span>
+        <h3>Séance de fond</h3>
+        <p>Massage somatique ou accompagnement transformatif selon votre besoin du moment. Un travail qui va aux racines.</p>
+        <span class="st-dur">1h minimum</span>
+      </div>
+      <div class="step r d3">
+        <span class="st-n">03</span>
+        <h3>Intégration et suivi</h3>
+        <p>Ce qui se passe après la séance est aussi important que la séance elle-même. Nous définissons ensemble un rythme adapté à votre vie.</p>
+        <span class="st-dur">Suivi sur-mesure</span>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="div"></div>
+
+<section id="services" class="s">
+  <div class="wrap">
+    <div class="svc-hd">
+      <div>
+        <span class="lbl r">Approche</span>
+        <h2 class="h2 r d1">Deux modalités.<br><em>Une seule intention.</em></h2>
+      </div>
+      <p class="body r d2">Chaque approche peut être pratiquée seule ou combinée. La plupart de mes clients en découvrent une, puis élargissent naturellement leur pratique.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc r">
+        <svg class="svc-ico" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="17" stroke="#c4996a" stroke-width=".8" opacity=".35"/><path d="M20 6 C20 6,12 14,12 20 C12 25.5 15.6 29 20 29 C24.4 29 28 25.5 28 20 C28 14 20 6 20 6Z" stroke="#c4996a" stroke-width="1" fill="none"/><line x1="20" y1="29" x2="20" y2="36" stroke="#c4996a" stroke-width="1"/></svg>
+        <div class="svc-cat">Corps · Somatique</div>
+        <h3>Massage Somatique</h3>
+        <p>Un travail en profondeur qui traverse simultanément les couches musculaires, les tensions tissulaires et les mémoires que le corps retient. Plus qu'un soin — une remise en présence.</p>
+        <ul>
+          <li>Libération des tensions chroniques profondes</li>
+          <li>Présence accrue, récupération durable</li>
+          <li>Ancrage dans le corps, après le travail mental</li>
+          <li>Régulation du système nerveux</li>
+        </ul>
+        <div class="svc-pr">CHF 150 <small>· séance 1h</small></div>
+      </div>
+      <div class="svc r d1">
+        <svg class="svc-ico" viewBox="0 0 40 40" fill="none"><path d="M10 32 C10 32 14 18 20 16 C26 14 30 22 30 22" stroke="#c4996a" stroke-width="1" fill="none" stroke-linecap="round" opacity=".35"/><path d="M6 38L20 16L34 38" stroke="#c4996a" stroke-width=".9" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="11" r="4" stroke="#c4996a" stroke-width="1"/></svg>
+        <div class="svc-cat">Développement · Conscient</div>
+        <h3>Accompagnement Transformatif</h3>
+        <p>Un espace pour traverser ce qui vous retient et retrouver votre propre direction. Pour ceux qui veulent agir dans leur vie de manière délibérée, consciente et ancrée.</p>
+        <ul>
+          <li>Sortir des schémas limitants structurels</li>
+          <li>Clarifier ses relations — soi, famille, travail</li>
+          <li>Connaissance de soi approfondie</li>
+          <li>Pensée systémique — décisions ancrées</li>
+        </ul>
+        <div class="svc-pr">CHF 170 <small>· séance 1h</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="div"></div>
+
+<section id="about" class="s">
+  <div class="wrap">
+    <div class="ab-wrap">
+      <div class="pf r">
+        <div class="pf-ph"><span>M</span></div>
+      </div>
+      <div>
+        <span class="lbl r">À propos</span>
+        <h2 class="h2 r d1">Un catalyseur.<br>Jamais <em>un sauveur.</em></h2>
+        <blockquote class="ab-q r d2">
+          "Ma pratique ne cherche pas à changer qui vous êtes. Elle crée les conditions pour que ce qui est retenu se libère — et que ce qui veut advenir puisse le faire."
+        </blockquote>
+        <p class="ab-b r d2">Après plus de 9 années de recherches et de pratique, j'ai développé une approche qui travaille là où les mots ne suffisent plus : dans le corps. Vous êtes l'acteur principal de ce processus. Je suis là pour créer les conditions.</p>
+        <p class="ab-b r d2">Mon travail se situe à la jonction du corps et de l'esprit. Il s'articule naturellement avec ce que vous faites par ailleurs — sans le remplacer.</p>
+        <div class="stats r d3">
+          <div><div class="s-n">9+</div><div class="s-l">Années de pratique</div></div>
+          <div><div class="s-n">1h</div><div class="s-l">Durée min.</div></div>
+          <div><div class="s-n">GE</div><div class="s-l">Genève · Suisse</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="div"></div>
+
+<section id="manifeste" class="s">
+  <div class="wrap" style="position:relative;z-index:1">
+    <span class="lbl r" style="display:block;text-align:center">Philosophie</span>
+    <p class="mani r d1">
+      Ce qui retient n'est jamais<br>
+      ce que l'on croit.<br>
+      Le corps sait avant l'esprit.<br>
+      Il porte ce que les mots<br>
+      <em>n'ont pas encore dit.</em>
+    </p>
+    <div class="div-g" style="max-width:160px;margin:0 auto 2.8rem"></div>
+    <p class="body r d2" style="text-align:center;max-width:480px;margin:0 auto 3rem">
+      Il ne s'agit pas de réparer ce qui est cassé. Il s'agit de libérer ce qui est retenu — et de reprendre sa vie de manière consciente et responsable.
+    </p>
+    <div class="tags r d3">
+      <span class="tag">Corps · Esprit</span>
+      <span class="tag">Médecine intégrative</span>
+      <span class="tag">Bioénergétique</span>
+      <span class="tag">Développement conscient</span>
+      <span class="tag">Genève · Suisse</span>
+    </div>
+  </div>
+</section>
+<div class="div"></div>
+
+<section id="invest" class="s">
+  <div class="wrap">
+    <div class="inv-hd">
+      <div>
+        <span class="lbl r">Investissement</span>
+        <h2 class="h2 r d1">Clair.<br><em>Sans ambiguïté.</em></h2>
+      </div>
+      <p class="body r d2">La première séance est à tarif découverte — pour ressentir l'approche avant de vous engager. Chaque séance est entièrement personnalisée.</p>
+    </div>
+    <div class="inv-grid r">
+      <div class="inv">
+        <div class="inv-cat">Corps</div>
+        <div class="inv-name">Massage Somatique</div>
+        <div class="inv-rows">
+          <div class="inv-row"><span class="inv-lbl">Première séance</span><span class="inv-amt">CHF 120</span></div>
+          <div class="inv-row"><span class="inv-lbl">Séance 1h</span><span class="inv-amt">CHF 150</span></div>
+        </div>
+        <div class="inv-sep"></div>
+        <p class="inv-combo">Combiné avec Accompagnement : <strong>CHF 280</strong> · 2h</p>
+      </div>
+      <div class="inv feat">
+        <div class="inv-cat">Développement</div>
+        <div class="inv-name">Accompagnement Transformatif</div>
+        <div class="inv-rows">
+          <div class="inv-row"><span class="inv-lbl">Première séance</span><span class="inv-amt">CHF 120</span></div>
+          <div class="inv-row"><span class="inv-lbl">Séance 1h</span><span class="inv-amt">CHF 170</span></div>
+        </div>
+        <div class="inv-sep"></div>
+        <p class="inv-combo">Combiné avec Massage : <strong>CHF 280</strong> · 2h</p>
+      </div>
+    </div>
+    <div class="inv-disco r">
+      <div>
+        <h3>Une première rencontre.</h3>
+        <p>30 minutes, sans engagement, pour échanger sur votre situation et trouver ensemble l'approche la plus juste pour vous.</p>
+      </div>
+      <a href="#contact" class="btn btn-g" style="white-space:nowrap">Première rencontre</a>
+    </div>
+    <p class="inv-note r">Par respect mutuel de nos engagements, toute séance non annulée 48h à l'avance est maintenue. Déplacement à domicile : +CHF 30.</p>
+  </div>
+</section>
+<div class="div"></div>
+
+<section id="contact">
+  <div class="wrap" style="position:relative;z-index:1">
+    <svg class="ct-logo r" viewBox="0 0 100 100" fill="none"><line x1="50" y1="50" x2="50" y2="72" stroke="#c4996a" stroke-width="2.5"/><path d="M50 72 C40 79 28 84 16 88" stroke="#c4996a" stroke-width="1.5" fill="none" stroke-linecap="round"/><path d="M50 72 C60 79 72 83 82 87" stroke="#c4996a" stroke-width="1.5" fill="none" stroke-linecap="round"/><path d="M50 72 C46 80 43 86 40 93" stroke="#c4996a" stroke-width="1.5" fill="none" stroke-linecap="round"/><circle cx="50" cy="32" r="22" stroke="#c4996a" stroke-width="1.3" fill="none"/><circle cx="33" cy="38" r="12" stroke="#c4996a" stroke-width="0.9" fill="none" opacity="0.55"/><circle cx="67" cy="38" r="12" stroke="#c4996a" stroke-width="0.9" fill="none" opacity="0.55"/><circle cx="50" cy="17" r="10" stroke="#c4996a" stroke-width="0.9" fill="none" opacity="0.55"/></svg>
+    <h2 class="h2 ct-h2 r d1">Votre transformation<br>commence par <em>un échange.</em></h2>
+    <p class="ct-sub r d2">La volonté d'avancer est la seule condition requise. Le reste, c'est mon travail.</p>
+    <a href="mailto:contact@marcus-therapie.ch" class="btn btn-g r d3">Demander une consultation</a>
+    <p class="ct-email r d3">Ou écrivez directement : <a href="mailto:contact@marcus-therapie.ch">contact@marcus-therapie.ch</a></p>
+    <div class="ct-loc r d4">
+      <div class="loc"><div class="lc">Localisation</div><div class="lv">Genève, Suisse</div></div>
+      <div class="loc"><div class="lc">Séances</div><div class="lv">1h minimum</div></div>
+      <div class="loc"><div class="lc">Première rencontre</div><div class="lv">Sans engagement</div></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="fb">
+    <svg viewBox="0 0 100 100" fill="none"><line x1="50" y1="50" x2="50" y2="72" stroke="#c4996a" stroke-width="2.5"/><path d="M50 72 C40 79 28 84 16 88" stroke="#c4996a" stroke-width="1.5" fill="none" stroke-linecap="round"/><path d="M50 72 C60 79 72 83 82 87" stroke="#c4996a" stroke-width="1.5" fill="none" stroke-linecap="round"/><path d="M50 72 C46 80 43 86 40 93" stroke="#c4996a" stroke-width="1.5" fill="none" stroke-linecap="round"/><circle cx="50" cy="32" r="22" stroke="#c4996a" stroke-width="1.3" fill="none"/><circle cx="33" cy="38" r="12" stroke="#c4996a" stroke-width="0.9" fill="none" opacity="0.55"/><circle cx="67" cy="38" r="12" stroke="#c4996a" stroke-width="0.9" fill="none" opacity="0.55"/><circle cx="50" cy="17" r="10" stroke="#c4996a" stroke-width="0.9" fill="none" opacity="0.55"/></svg>
+    <span>Marcus</span>
+  </div>
+  <ul class="fl">
+    <li><a href="#pourqui">Pour qui</a></li>
+    <li><a href="#services">Approche</a></li>
+    <li><a href="#about">À propos</a></li>
+    <li><a href="#invest">Investissement</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <p class="fc">Thérapeute Bioénergétique · Genève · Médecine intégrative</p>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => nav.classList.toggle('sc', scrollY > 60), {passive:true});
+  const io = new IntersectionObserver(e => {
+    e.forEach(x => { if(x.isIntersecting){ x.target.classList.add('on'); io.unobserve(x.target); } });
+  }, {threshold:.15});
+  document.querySelectorAll('.r').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
